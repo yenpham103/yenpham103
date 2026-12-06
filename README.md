@@ -29,16 +29,6 @@ I build LLM evaluation and AI agent platforms that keep people in the loop, and 
 - **AI agents.** Agent workflows with human approval at the steps that matter, and MCP servers that give coding assistants project context.
 - **Full-stack engineering.** TypeScript and Go services, NestJS and Next.js apps, PostgreSQL and Redis, shipped with Docker and CI/CD.
 
-## Experience
-
-| Period | Role | Company |
-| :-- | :-- | :-- |
-| Aug 2026 to now | Senior Software Engineer | SmartOSC |
-| Jun 2025 to Aug 2026 | Full Stack Developer | LTS Group |
-| Jun 2022 to Jun 2025 | Fullstack DevOps Engineer | BSS Commerce |
-
-The full story, with projects and writing, is on [charles.kelidon.tech](https://charles.kelidon.tech).
-
 ## Stack
 
 <p>
@@ -57,12 +47,3 @@ The full story, with projects and writing, is on [charles.kelidon.tech](https://
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Cprisma%2Cfastapi&perline=8&theme=dark" /><img alt="PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Prisma, FastAPI" src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Cprisma%2Cfastapi&perline=8&theme=light" /></picture><br/>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgitlab%2Cjenkins%2Ccloudflare%2Clinux%2Cgit%2Cjest%2Cvitest&perline=9&theme=dark" /><img alt="Docker, Nginx, GitLab, Jenkins, Cloudflare, Linux, Git, Jest, Vitest" src="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgitlab%2Cjenkins%2Ccloudflare%2Clinux%2Cgit%2Cjest%2Cvitest&perline=9&theme=light" /></picture>
 </p>
-
-<details>
-<summary><sub>Contribution graph</sub></summary>
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yenpham103/yenpham103/main/profile-3d-contrib/profile-night-green.svg" />
-  <img alt="3D contribution graph" src="https://raw.githubusercontent.com/yenpham103/yenpham103/main/profile-3d-contrib/profile-green.svg" />
-</picture>
-</details>
