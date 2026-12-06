@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="56" viewBox="0 0 132 56" role="img" aria-label="Email">
+<defs><style>@font-face{font-family:"K-sans-semibold";src:url(data:font/woff2;base64,d09GMgABAAAAAAKIAA4AAAAABNgAAAI3AAEAgwAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgSocKgZgAFQRCAqCcII7ATYCJAMcCxAABCAFBgcgG5wDKB6FceNT4hBaXOKpHLMm69VGqOQ8RPv978zc/aKCVTGtkMTSIxFFLJMrUTxS2YNxeS9yEJKgJNS5qe/zoEYkKQn9b8/PefCmbrThtaFMBzyR7wl8sCzxBAMLs2FZAo9HHJEEtU16aDAkbpEnHF2K4a8Q6AWkEIoQ6LbKCXn4aHwSUG9cbqoBqgKVQLSuN9QAHoFQpE6hUzoIjdOyYLShSCmpB6gBAHTSnLoNZZpohGJhgExz9bX0iA9tAyWz8jwM+UoCnFoSFzgjEGrwOPmFsG5RdfPj/x/lbxCAgBzOByzCItFgFEpgFNp+oFenVCyKkK9cdYUDVWX1m+U6U6frpMBFQlQGQAfoRwduAm8AKICQUgh6pwbJaLShB0OBXpHRen22wiEhSGgigji6fEocPocgui4yk4cPT+HB2RFp5OQC0XV+nDu8iuhacysr8GA5C9ODJuXKlh56Pq3tvIYzC2nh4pScQXajujaJw8uuOO/4l/eWsmW/Rr+t6haQz7iFyFMqsSefMvtisa1zITI3v1Srb6I4383t2rRmlF1lWZfEGQyq1y0WV+5ywdtC1Z5cvqdSXcrll0WFzD4mRPvr/bd3H47FfPQcNvrFeYmQHmcDQr1jnepkZ35fhHXbrJrXSdwXXrRcQC92B4BAeOzX+TqZS9v9r5OGeoHPv4+XAN93Bd/B1loT0kC7BMHPq+Z+BwuYgcDHdsQ3eUt0voGtIREYHNHNfYGeEOiwARIEZLuGqc5G) format("woff2")}
+.label{font:600 20px "K-sans-semibold",-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-.005em;fill:#F3F5F6}
+</style></defs>
+<rect width="132" height="56" rx="14" fill="#112C34"/><rect x=".75" y=".75" width="130.5" height="54.5" rx="13.25" fill="none" stroke="#2B4A53" stroke-width="1.5"/>
+<svg x="22" y="17.0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FD6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+<text x="55" y="35.0" class="label">Email</text>
+</svg>
