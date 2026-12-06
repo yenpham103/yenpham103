@@ -19,8 +19,8 @@ I build LLM evaluation and AI agent platforms that keep people in the loop, and 
 ## Building at Kelidon Labs
 
 <p>
-  <a href="https://kelidon.tech/runstage"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-runstage-dark.svg" /><img width="410" alt="Runstage: design, test and run AI agent workflows, with a person approving every step that matters." src="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-runstage-light.svg" /></picture></a>
-  <a href="https://kelidon.tech/poise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-poise-dark.svg" /><img width="410" alt="Poise: an English interview coach for Vietnamese candidates, with speaking practice and voice mock interviews." src="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-poise-light.svg" /></picture></a>
+  <a href="https://runstage.kelidon.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-runstage-dark.svg" /><img width="410" alt="Runstage: design, test and run AI agent workflows, with a person approving every step that matters." src="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-runstage-light.svg" /></picture></a>
+  <a href="https://poise.kelidon.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-poise-dark.svg" /><img width="410" alt="Poise: an English interview coach for Vietnamese candidates, with speaking practice and voice mock interviews." src="https://raw.githubusercontent.com/yenpham103/yenpham103/main/assets/brand/product-poise-light.svg" /></picture></a>
 </p>
 
 ## Focus
